@@ -87,6 +87,7 @@ export const routes: RouteObject[] = [
       { path: "personal-branding", lazy: page(() => import('./pages/PersonalBranding')) },
       { path: "content-digital", lazy: page(() => import('./pages/ContentDigital')) },
       { path: "developpement-web", lazy: page(() => import('./pages/DeveloppementWeb')) },
+      { path: "agence-seo-maroc", lazy: page(() => import('./pages/AgenceSeoMaroc')) },
       { path: "marketing-digital", lazy: page(() => import('./pages/MarketingDigital')) },
       { path: "publicite-en-ligne", lazy: page(() => import('./pages/PubliciteEnLigne')) },
       { path: "e-commerce-shopify", lazy: page(() => import('./pages/ECommerceShopify')) },

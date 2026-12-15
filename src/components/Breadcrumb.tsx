@@ -13,6 +13,7 @@ export const Breadcrumb = () => {
     'influence-marketing': 'Influence Marketing',
     'personal-branding': 'Personal Branding',
     'content-digital': 'Content Digital',
+    'agence-seo-maroc': 'Agence SEO au Maroc',
     'marketing-digital': 'Marketing Digital',
     'publicite-en-ligne': 'Publicité en ligne',
     'e-commerce-shopify': 'E-commerce & Shopify',
