@@ -7,6 +7,7 @@ import { trackWhatsAppClick } from "@/lib/tracking";
 const directionLinks = [
   ["Direction externalisée", "/direction-marketing-externalisee"],
   ["Branding & identité", "/branding"],
+  ["Adaptation de marque au Maroc", "/adaptation-marque-internationale-maroc"],
   ["Conseil stratégique", "/conseil-strategique"],
   ["Personal branding", "/personal-branding"],
 ];

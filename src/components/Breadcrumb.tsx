@@ -8,6 +8,7 @@ export const Breadcrumb = () => {
 
   const breadcrumbNameMap: { [key: string]: string } = {
     'branding': 'Branding',
+    'adaptation-marque-internationale-maroc': 'Adaptation de marque au Maroc',
     'evenementiel': 'Événementiel Corporate',
     'influence-marketing': 'Influence Marketing',
     'personal-branding': 'Personal Branding',

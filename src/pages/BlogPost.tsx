@@ -41,7 +41,8 @@ const BlogPost = () => {
   const readingTime = getArticleReadingTime(post.content, isArabic);
   const modifiedDate = post.modifiedDate ?? post.publishDate;
   const seoTitle = post.seoTitle ?? post.title;
-  const englishCounterpart = post.slug === 'adapter-marque-internationale-maroc'
+  const isBrandLocalisationGuide = post.slug === 'adapter-marque-internationale-maroc';
+  const englishCounterpart = isBrandLocalisationGuide
     ? 'https://linkagency.ma/en/insights/brand-localisation-morocco'
     : undefined;
 
@@ -177,6 +178,11 @@ const BlogPost = () => {
           
           {/* Article Content with Premium Prose System */}
           <ArticleContent content={post.content} isPillar={isPillar} />
+          {isBrandLocalisationGuide && (
+            <Link to="/adaptation-marque-internationale-maroc" className="mt-8 inline-block text-primary underline underline-offset-4">
+              Découvrir notre accompagnement pour adapter une marque internationale au Maroc
+            </Link>
+          )}
           
           {/* Tags */}
           <div className="mt-12 sm:mt-14 pt-8 border-t border-border/40">

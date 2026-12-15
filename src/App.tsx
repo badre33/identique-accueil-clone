@@ -81,6 +81,7 @@ export const routes: RouteObject[] = [
       { path: "en/insights/choose-marketing-partner-morocco", lazy: page(() => import('./pages/ChooseMarketingPartnerMoroccoInsightEn')) },
       { path: "direction-marketing-externalisee", lazy: page(() => import('./pages/DirectionMarketingExternalisee')) },
       { path: "branding", lazy: page(() => import('./pages/Branding')) },
+      { path: "adaptation-marque-internationale-maroc", lazy: page(() => import('./pages/AdaptationMarqueMaroc')) },
       { path: "evenementiel", lazy: page(() => import('./pages/Evenementiel')) },
       { path: "influence-marketing", lazy: page(() => import('./pages/InfluenceMarketing')) },
       { path: "personal-branding", lazy: page(() => import('./pages/PersonalBranding')) },
