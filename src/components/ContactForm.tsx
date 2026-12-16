@@ -51,9 +51,18 @@ type FormData = z.infer<typeof formSchema>;
 const services = [
   'Direction marketing externalisée',
   'Branding & Identité visuelle',
+  'Adaptation de marque au Maroc',
+  'Conseil stratégique marketing',
+  'Personal branding',
   'Social Media Management',
   'Création de contenu',
+  'Marketing digital',
+  'Référencement naturel (SEO)',
   'Campagnes publicitaires',
+  'E-commerce & Shopify',
+  'Développement web',
+  'Analytics & suivi des conversions',
+  'Influence marketing',
   'Vidéo & Motion Design',
   'Événements corporate & activations',
   'Autre'
